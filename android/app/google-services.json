@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "350831076532",
+    "project_id": "madl-34502",
+    "storage_bucket": "madl-34502.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:350831076532:android:7c5676ae230efde56263e1",
+        "android_client_info": {
+          "package_name": "com.example.turing_quest"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDtvq3y7grTtjZUwcaXP02K4VApoU-WCAU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
